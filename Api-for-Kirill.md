@@ -28,5 +28,6 @@
   * POST = принимает XML файл курса, возвращает статус 200
 * `/schemas/files` = возвращает имена XML файлов, для последующего скачиваня через [StaticResolver](https://github.com/Alexjsja/SpringTaskManager/blob/remaster/src/main/java/com/bestSpringApplication/taskManager/Controllers/StaticResolver.java)
 * `/schema/{schemaId}` = возвращает объект [учебного курса](https://github.com/Alexjsja/SpringTaskManager/blob/remaster/src/main/java/com/bestSpringApplication/taskManager/models/classes/StudySchema.java)
+* `/statuses/ru` = возвращает русские статусы заданий
 # В случае неправильного запроса или ошибки сервера 
 ## возвращается объект [ошибки](https://github.com/Alexjsja/SpringTaskManager/blob/remaster/src/main/java/com/bestSpringApplication/taskManager/utils/exceptions/forClient/ErrorMessage.java) с соответствующими статусами
