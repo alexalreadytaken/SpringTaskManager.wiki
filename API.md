@@ -1,5 +1,6 @@
-## админские урлы
+## админские урлы (prefix = `/admin`)
 * `/schema/{schemaId}/summary` = сводка по курсу, возвращает объект [summary](https://github.com/Alexjsja/SpringTaskManager/blob/remaster/src/main/java/com/bestSpringApplication/taskManager/models/classes/Summary.java)
+* `/schema/{schemaId}/candidates` = возвращает список студентов, которым еще не назначена эта схема
 * `/schema/{schemaId}/state` = состояние курса у каждого назначенного студента, возвращает список объектов [UserTaskState](https://github.com/Alexjsja/SpringTaskManager/blob/remaster/src/main/java/com/bestSpringApplication/taskManager/models/entities/UserTaskState.java)
 * `/schema/{schemaId}/addTo/user/{userId}` = назначение студента на курс, возвращает ответ со статусом 200
 * `/schema/{schemaId}/addTo/group/groupId}` = назначение группы на курс, возвращает ответ со статусом 200
@@ -11,7 +12,7 @@
 * `/user/{userId}/schema/{schemaId}/opened` = возвращает список [заданий ](https://github.com/Alexjsja/SpringTaskManager/blob/remaster/src/main/java/com/bestSpringApplication/taskManager/models/classes/StudyTask.java), которые на данный момент выполняет студент
 ***
 
-## урлы студента 
+## урлы студента (prefix = `/study`)
 (id студента берется из cookie)
 * `/schemas/opened` = возвращает список корневых [заданий](https://github.com/Alexjsja/SpringTaskManager/blob/remaster/src/main/java/com/bestSpringApplication/taskManager/models/classes/StudyTask.java), соостветствующих курсам, которые открыты студенту
 * `/tasks/opened` =  возвращает список [заданий ](https://github.com/Alexjsja/SpringTaskManager/blob/remaster/src/main/java/com/bestSpringApplication/taskManager/models/classes/StudyTask.java), которые на данный момент выполняет студент
